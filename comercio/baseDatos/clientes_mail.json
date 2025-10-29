@@ -1,0 +1,18 @@
+[
+    {
+        "id_cliente_mail": "1",
+        "mail": "uno@gmail.com"
+    },
+    {
+        "id_cliente_mail": "2",
+        "mail": "dos@gmail.com"
+    },
+    {
+        "id_cliente_mail": "3",
+        "mail": "tres@gmail.com"
+    },
+    {
+        "id_cliente_mail": "4",
+        "mail": "cuatro@gmail.com"
+    }
+]

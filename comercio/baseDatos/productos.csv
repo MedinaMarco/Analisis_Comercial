@@ -1,0 +1,6 @@
+id_producto,descripcion,precio,id_rubro,stock
+1,Coca,10000,1,50
+2,pc,11000,3,25
+3,notebook,600000,2,15
+4,Monitor,80000,2,30
+5,Teclado,15000,2,40

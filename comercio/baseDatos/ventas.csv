@@ -1,0 +1,5 @@
+id_venta,id_factura_enc,total_venta
+1,2,10000
+2,1,11000
+3,3,600000
+4,2,200000

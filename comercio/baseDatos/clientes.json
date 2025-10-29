@@ -1,0 +1,32 @@
+[
+    {
+        "id_clientes": "1",
+        "nombre": "Juan Pérez",
+        "id_localidad": "1",
+        "domicilio": "Av. Siempre Viva 123"
+    },
+    {
+        "id_clientes": "2",
+        "nombre": "María Gómez",
+        "id_localidad": "2",
+        "domicilio": "Calle Mitre 456"
+    },
+    {
+        "id_clientes": "3",
+        "nombre": "Carlos López",
+        "id_localidad": "1",
+        "domicilio": "San Martín 789"
+    },
+    {
+        "id_clientes": "4",
+        "nombre": "Lucía Fernández",
+        "id_localidad": "3",
+        "domicilio": "Belgrano 1010"
+    },
+    {
+        "id_clientes": "5",
+        "nombre": "Pedro Ramírez",
+        "id_localidad": "2",
+        "domicilio": "Rivadavia 222"
+    }
+]
